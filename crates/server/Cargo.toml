@@ -1,0 +1,35 @@
+[package]
+name = "server"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "encrust-server"
+path = "src/main.rs"
+
+[dependencies]
+common = { path = "../common" }
+db = { path = "../db" }
+scheduler = { path = "../scheduler" }
+metrics = { path = "../metrics" }
+storage = { path = "../storage" }
+scene-splitter = { path = "../scene-splitter" }
+reassembly = { path = "../reassembly" }
+
+tokio = { workspace = true }
+axum = { workspace = true }
+axum-extra = { workspace = true }
+tower = { workspace = true }
+tower-http = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+async-trait = { workspace = true }
+bytes = { workspace = true }
+futures = { workspace = true }
+tokio-util = { workspace = true }
